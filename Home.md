@@ -1,1 +1,2 @@
-Welcome to the october-21-group-proj wiki!
+### [Feature List](https://github.com/equan1090/retro-tracker/wiki/Feature-List)
+List of features needed for the minimum viable product (MVP)
