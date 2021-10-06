@@ -12,7 +12,6 @@
 * Logged in users can create/modify/delete a Project
 * All users can view projects
 * Logged in users have multiple projects
-* Logged in users can support other projects
 
 
 ## 4. Search
@@ -20,6 +19,9 @@
 
 ## 5. Categories/ Discover
 * All Users can explore and discover projects that seem interesting
+
+## 4. Backers
+* Logged in users are able to back projects.
 
 ## 6. Production README
 * Brief explanation of what the app is and does.
