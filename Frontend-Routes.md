@@ -3,10 +3,10 @@
 ## Log in page
 A logged in user will get redirected to the home page. 
 This page displays a log in form.
-* `/login'
+* `/login`
 
 ## Sign up page
-* '/sign-up'
+* `/sign-up`
 
 ## Home Page
 All users will see a featured project and recommended projects.
