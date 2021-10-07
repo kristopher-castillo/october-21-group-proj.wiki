@@ -23,8 +23,11 @@ All users will see a project's title, image, description, funding goal, and curr
 Logged in users can create new projects.
 * `/projects/new`
 
-
 ## Categories
 All users will be able to view a list of categories click on a category will navigate to a page with a list of projects that fit the selected category.
 * `/categories`
 * `/categories/<int:category_id>`
+
+## Search
+All users can search for projects or categories.
+* `/search`
