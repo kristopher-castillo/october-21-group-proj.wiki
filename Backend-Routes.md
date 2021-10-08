@@ -13,23 +13,23 @@ Returns JSON and will be used by frontend routes for accessing database from the
 
 ## Projects
 * Creates a project
-  * ` POST /api/projects `
+  * ` POST /api/projects`
 
 * Get all projects
   * `GET /api/projects`
 
 * Get specific projects
-  * `GET /api/projects/<int:id>
+  * `GET /api/projects/<int:id>`
 
 * Edit specific project
-  * `PUT /api/projects/<int:id>
+  * `PUT /api/projects/<int:id>`
 
 * Delete specific project
-  * `DELETE /api/projects/<int:id>
+  * `DELETE /api/projects/<int:id>`
 
 ## Categories
 * Get all categories
-  * `GET /api/categories
+  * `GET /api/categories`
 
 * Create category
   * `POST /api/categories`
