@@ -20,7 +20,28 @@
 | category_id | integer | not null|
 | user_id | integer | not null
 
+* Foreign Key category_id references Categories.id
+* Foreign Key user_id references Users.id
 
+### Categories 
+|  column name | data type  | details   |
+|---|---|---|
+| id | integer | not null, primary key |
+| category_name | string | not nullable, unique |
+| project_id | integer | nullable |
+
+* Foreign Key project_id references Projects.id
+
+### Pledges
+|  column name | data type  | details   |
+|---|---|---|
+| id | integer | not null, primary key |
+| amount | integer | not nullable |
+| user_id | integer | not nullable |
+| project_id | integer | not nullable |
+
+* Foreign Key user_id references Users.id
+* Foreign Key priject_id references Projects.id
 
 
 
