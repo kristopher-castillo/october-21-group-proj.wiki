@@ -7,7 +7,10 @@
 | username  | varchar(25)  | not null, unique |
 | hashedPassword  | varchar  | not null |
 | email  | varchar(50)  | not null, unique |
-| money | float
+| money | float | nullable
+
+### Projects
+| 
 
 
 
