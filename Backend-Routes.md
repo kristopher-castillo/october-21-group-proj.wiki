@@ -39,3 +39,13 @@ Returns JSON and will be used by frontend routes for accessing database from the
 
 * Delete specific category
   * `DELETE /api/categories/<int:id>`
+
+## Pledges
+* Get specific pledges
+  * `GET /api/pledges/<int:id>`
+
+* Create pledges
+  * `POST /api/pledges`
+
+* Get all pledges
+  * `GET /api/pledges`
