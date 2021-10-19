@@ -46,4 +46,4 @@
 
 
 ## Schema Diagram
-![](https://github.com/kristopher-castillo/october-21-group-proj/blob/main/database-schema.png)
+![](https://github.com/kristopher-castillo/october-21-group-proj/blob/main/Database-Schema%20(2).png)
